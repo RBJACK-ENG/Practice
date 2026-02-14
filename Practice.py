@@ -10,7 +10,7 @@ from PyQt5.QtCore import Qt
 def compute_reactions(L, P, a, w):
     """Simply supported beam with point load P at x=a and full-span UDL w."""
     total_udl = w * L
-    RB = (P * a + total_udl * (L / 2.0)) / L
+    RB = (P * a + total_udl * (L / 3.0)) / L
     RA = (P + total_udl) - RB
     return RA, RB
 
